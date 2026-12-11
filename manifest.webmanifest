@@ -1,10 +1,10 @@
 {
  "name": "At Ease Travel Co.",
  "short_name": "At Ease",
- "start_url": "/",
+ "start_url": "/app/",
  "scope": "/",
  "display": "standalone",
- "background_color": "#fbf7f2",
+ "background_color": "#0a1a31",
  "theme_color": "#111a3a",
  "icons": [
   {
