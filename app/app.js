@@ -23,5 +23,5 @@
    document.body.appendChild(t)}
  }
  if(document.body)build();else document.addEventListener('DOMContentLoaded',build);
- if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(function(g){g.update()}).catch(function(){});var _r=0;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!_r){_r=1;location.reload()}});
+ if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(function(g){g.update()}).catch(function(){});var _r=!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',function(){if(!_r){_r=1;location.reload()}});
 })();
