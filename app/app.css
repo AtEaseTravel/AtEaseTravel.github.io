@@ -1,0 +1,15 @@
+/* At Ease app shell: bottom tab bar (phone widths only). Site code untouched. */
+#ae-app-tabs{display:none}
+@media (max-width:820px){
+ html body{padding-bottom:calc(64px + env(safe-area-inset-bottom))!important}
+ #ae-app-tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#111a3a;
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 20px rgba(10,26,49,.28);
+  font-family:Inter,system-ui,-apple-system,sans-serif}
+ #ae-app-tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:rgba(255,255,255,.72)!important;
+  text-decoration:none!important;font-size:10.5px;font-weight:600;letter-spacing:.01em;padding:4px 0;border-radius:10px;line-height:1.1;-webkit-tap-highlight-color:transparent}
+ #ae-app-tabs a svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ #ae-app-tabs a[aria-current=page]{color:#fff!important}
+ #ae-app-tabs a[aria-current=page] svg{stroke:#ffd84d}
+ #ae-app-tabs a.ae-cta{color:#fff!important;flex:1.35;white-space:nowrap}
+ #ae-app-tabs a.ae-cta svg{stroke:#ff6a1a}
+}
