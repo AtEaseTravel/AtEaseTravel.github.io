@@ -2,7 +2,7 @@
 <title>My Trip · At Ease Travel Co.</title><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="At Ease"><meta name="theme-color" content="#0a1a31">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/app/ui.css?v=1"><link rel="stylesheet" href="/app/app.css?v=2"></head><body><div class="wrap"><div class="ptitle"><h1>My Trip</h1></div>
+<link rel="stylesheet" href="/app/ui.css?v=9"><link rel="stylesheet" href="/app/app.css?v=2"></head><body><div class="wrap"><div class="ptitle"><h1>My Trip</h1></div>
 <div style="margin-top:14px"><div id="tripcard"></div><script>document.addEventListener('DOMContentLoaded',function(){var t=AE.S.trip,el=document.getElementById('tripcard');
 if(!t){el.innerHTML='<div class="glass empty"><h3 class="disp" style="font-size:22px">Your next sailing</h3><p>Add your ship, date and cabin for a countdown and a checklist.</p><button class="btn gold" onclick="AE.open(\'sh-trip\')">Add my sailing</button></div>';return}
 var n=AE.days(t.date),nm=AE.SHIPS[t.ship];
@@ -43,4 +43,4 @@ function lg(){var n=0,sh={};S.log.forEach(function(l){n+=+l.nights;sh[l.ship]=1}
 document.getElementById('log').innerHTML=S.log.slice().sort(function(a,b){return a.date<b.date?1:-1}).map(function(l){var i=S.log.indexOf(l);return '<div class="li"><span class="th" style="background-image:url(/app/img/'+l.ship+'.jpg)"></span><span style="flex:1"><h3>'+AE.SHIPS[l.ship]+'</h3><p>'+AE.fmt(l.date)+' · '+l.nights+' nights</p></span><button class="del" aria-label="Remove" data-i="'+i+'">×</button></div>'}).join('')}
 document.getElementById('log').addEventListener('click',function(e){var i=e.target.getAttribute('data-i');if(i==null)return;S.log.splice(+i,1);AE.save();lg()});
 document.getElementById('f-log').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(this);S.log.push({ship:f.get('ship'),nights:+f.get('nights'),date:f.get('date')});AE.save();this.reset();lg()});lg();
-})</script></div><script src="/app/ui.js?v=1"></script><script src="/app/app.js?v=2"></script></body></html>
+})</script></div><script src="/app/ui.js?v=9"></script><script src="/app/app.js?v=2"></script></body></html>
