@@ -1,5 +1,5 @@
 /* Minimal service worker: network first, cached copy if offline. */
-var C='ae-app-v2';
+var C='ae-app-v3';
 self.addEventListener('install',function(e){self.skipWaiting()});
 self.addEventListener('activate',function(e){e.waitUntil(self.clients.claim())});
 self.addEventListener('fetch',function(e){
